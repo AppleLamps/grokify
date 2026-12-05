@@ -19,7 +19,7 @@ Review the full project for optimization, security, cost-control, data-leak, and
    - Upgrade `next`, `@vercel/blob`, `postcss`, and compatible patch/minor packages.
    - Plan the `drizzle-orm` upgrade separately because audit marks it as breaking.
    - Replace `next lint` with a working ESLint command and add lint to the standard verification set.
-   - Set `turbopack.root` in `next.config.js` or remove the stray parent `C:\Users\lucas\package-lock.json` so builds resolve the intended workspace root.
+   - Set `turbopack.root` in `next.config.js` or remove the stray parent `C:\Users\user\package-lock.json` so builds resolve the intended workspace root.
 2. Network and upload hardening:
    - Restrict `/api/proxy-image` to `http:`/`https:`, block localhost/private/link-local metadata ranges, enforce image content types, add `fetchWithTimeout`, cap response bytes, and return `no-store` for failures.
    - Add decoded byte limits and MIME allowlists to image upload paths.
